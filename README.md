@@ -1,2 +1,8 @@
-# quickreference
-this is just a dumb repo so I have actually decent examples to remember how to use particular linux commands that I can curl when I need to
+# Reference
+
+## using scp
+
+```bash
+# send file to remote
+scp /path/to/file user@domain:/remote/path/
+```
